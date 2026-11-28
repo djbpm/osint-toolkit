@@ -290,6 +290,8 @@ Resources used to identify leaked credentials, breached accounts, exposed databa
 - **OnionSearch** — Command-line tool for searching Tor networks.  
   GitHub - megadose/OnionSearch: OnionSearch is a script that scrapes urls on different .onion search
   #### Enterprise & Defensive Monitoring
+- **AdverseMonitor by TERAPRIME** — Checks a domain against collected ransomware, extortion and breach claims.  
+  https://adversemonitor.com/scan
 - **SpyCloud** — Enterprise breach monitoring & ATO prevention.  
   https://spycloud.com/
 - **Constella Intelligence** — Digital identity risk & breach intelligence.  
