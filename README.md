@@ -990,6 +990,10 @@ WasItAI
 https://wasitai.com
  Simple AI image authenticity check
 
+IsThisPhoto.ai
+https://isthisphoto.ai/
+ Browser-based AI photo detector & local image forensics (EXIF, C2PA Content Credentials, compression heatmaps)
+
 Photo Forensics
 https://29a.ch/photo-forensics
 Error Level Analysis (ELA) & manipulation detection
